@@ -1,0 +1,2 @@
+Un sistema de trazabilidad es un conjunto de disciplinas de diferente naturaleza que, coordinadas entre sí, nos permiten obtener el seguimiento de los productos a lo largo de cualquier cadena del tipo que sea.
+![](http://2.bp.blogspot.com/-UCwnRaBWM4U/TzXASgVDSbI/AAAAAAAAARA/RkaJLkv2wKQ/s1600/trazabilidad.jpg)
