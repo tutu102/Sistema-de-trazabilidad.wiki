@@ -15,3 +15,5 @@ Este sistema de trazabilidad, que comienza por la identificación individual de 
 -Documento de Identificación Bovino (DIB) que acompañará al animal en todos sus traslados.
 -Libro de registro de la explotación que puede llevarse de forma manual o informatizada y debe estar accesible a la autoridad competente durante un periodo mínimo de tres años
 ![](https://www.sonda.com/media/casos/bovinouruguay_ZEmoFQ6.jpg.2000x587_q50_crop_upscale.jpg)
+
+# Pantallas de sistema de trazabilidad
