@@ -14,5 +14,4 @@ Este sistema de trazabilidad, que comienza por la identificación individual de 
 -Base de datos informatizada: en España se denomina SITRAN e integra al Registro General de Explotaciones Ganaderas (REGA), al Registro de Identificación Individual de Animales (RIIA) y al Registro de Movimientos (REMO).
 -Documento de Identificación Bovino (DIB) que acompañará al animal en todos sus traslados.
 -Libro de registro de la explotación que puede llevarse de forma manual o informatizada y debe estar accesible a la autoridad competente durante un periodo mínimo de tres años
-
-https://www.sonda.com/media/casos/bovinouruguay_ZEmoFQ6.jpg.2000x587_q50_crop_upscale.jpg
+![](https://www.sonda.com/media/casos/bovinouruguay_ZEmoFQ6.jpg.2000x587_q50_crop_upscale.jpg)
